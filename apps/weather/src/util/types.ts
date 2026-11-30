@@ -92,3 +92,10 @@ export interface HourlyProps{
 
   export type WeekDay = [string, ForecastItem[]];
  
+export interface DayGeneralInfo {
+   day: string, 
+   dayH: number, 
+   dayT: number, 
+   icon: string, 
+   humid: number,
+}

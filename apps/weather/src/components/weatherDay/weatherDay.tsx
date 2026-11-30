@@ -15,7 +15,7 @@ const WeatherDay = () => {
   //                         useQuery
 
   const { data, isPending, isError, error } = useQuery({
-    queryKey: ["forecast", params.city, params.day],
+    queryKey: ["forecast", params.city],
     enabled: Boolean(params.city),
     queryFn: async ({ signal }) => {
 
