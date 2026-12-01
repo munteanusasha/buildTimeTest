@@ -16,8 +16,6 @@ import weatherApi from "../../doc/axios";
 import dayjs from "dayjs";
 import WeatherWeek from "../weatherWeek/weatherWeek";
 import styles from "./weatherBoard.module.css";
-import type { DayGeneralInfo } from "../../util/types";
-
 
 const WeatherBoard = () => {
 
@@ -55,9 +53,9 @@ const WeatherBoard = () => {
     );
   }
 
-  function weekdaysGeneral(collection: DayGeneralInfo) {
+  function weekdaysGeneral(collection: any) {
     if (!collection) return;
-    const forecasts: Array<{}> = [];
+    const forecasts = [];
     collection.forEach((forecast: any, dayName: string) => {
       const first = forecast[0];
       forecasts.push({
